@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CPE 20 Prelim Reviewer",
-  description: "An interactive 50-question reviewer for Emerging Technologies in CPE.",
+  title: "CPE 20 Interactive Study Reviewer",
+  description: "A topic-based study reviewer with answer reveals, explanations, mastery tracking, and a searchable question bank.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
